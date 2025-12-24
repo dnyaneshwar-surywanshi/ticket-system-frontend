@@ -1,0 +1,20 @@
+<div class="ticket-wrapper">
+  <div *ngIf="loading" class="loading">Loading tickets...</div>
+  <div *ngIf="error" class="error-msg">{{ error }}</div>
+
+  <div *ngFor="let ticket of tickets" class="ticket-card">
+    <div class="ticket-header">
+      <h4 class="ticket-title">{{ ticket.Title }}</h4>
+      <button class="dashboard-btn" (click)="toggleDetails(ticket.Id)">
+        Get Details
+      </button>
+    </div>
+
+    <div *ngIf="selectedTicketId === ticket.Id" class="ticket-details">
+      <p><strong>ID:</strong> {{ ticket.Id }}</p>
+      <p><strong>Name:</strong> {{ ticket.Name }}</p>
+      <p><strong>Email:</strong> {{ ticket.Email }}</p>
+      <p><strong>Description:</strong> {{ ticket.Description }}</p>
+    </div>
+  </div>
+</div>

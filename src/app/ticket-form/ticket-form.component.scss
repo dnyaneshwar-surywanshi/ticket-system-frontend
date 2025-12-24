@@ -1,0 +1,92 @@
+/* Centered form wrapper */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  // background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  background: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Form card */
+.form-card {
+  background: #fff;
+  padding: 30px;
+ 
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  font-size: 24px;
+  color: #bc1888;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* Form fields */
+.form-group {
+   
+  margin-bottom: 20px;
+  margin-right: 30px;
+
+  input, textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    transition: all 0.3s ease;
+  }
+
+  input:focus, textarea:focus {
+    border-color: #bc1888;
+    outline: none;
+    box-shadow: 0 0 5px rgba(188, 24, 136, 0.5);
+  }
+
+  /* Error */
+  .invalid {
+    border-color: #dc3545 !important;
+    background: #ffe6e6;
+  }
+
+  .error-msg {
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 5px;
+    display: block;
+  }
+}
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #bc1888;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #9e116f;
+  color: #fff;
+  border-color: rgba(188, 24, 136, 0.5);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #bc1888;
+}
+ 
+// .custom-toast.success {
+//   background: linear-gradient(135deg, #28a745, #218838) !important;
+//   color: white !important;
+// }

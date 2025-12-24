@@ -1,0 +1,64 @@
+<div class="form-wrapper">
+  <div class="form-card">
+    <h2 class="form-title">Raise a Ticket</h2>
+    <form [formGroup]="ticketForm" (ngSubmit)="submitTicket()">
+
+      <!-- Title -->
+      <div class="form-group">
+        <input type="text" formControlName="title" placeholder="Title" 
+          [class.invalid]="ticketForm.get('title')?.invalid && ticketForm.get('title')?.touched">
+        <span class="error-msg" *ngIf="ticketForm.get('title')?.errors?.['required'] && ticketForm.get('title')?.touched">
+          Title is required
+        </span>
+        <span class="error-msg" *ngIf="ticketForm.get('title')?.errors?.['maxlength'] && ticketForm.get('title')?.touched">
+          Max 15 characters allowed
+        </span>
+        <span class="error-msg" *ngIf="ticketForm.get('title')?.errors?.['pattern'] && ticketForm.get('title')?.touched">
+          Only letters and numbers allowed
+        </span>
+      </div>
+
+      <!-- Name -->
+      <div class="form-group">
+        <input type="text" formControlName="name" placeholder="Your Name"
+          [class.invalid]="ticketForm.get('name')?.invalid && ticketForm.get('name')?.touched">
+        <span class="error-msg" *ngIf="ticketForm.get('name')?.errors?.['required'] && ticketForm.get('name')?.touched">
+          Name is required
+        </span>
+        <span class="error-msg" *ngIf="ticketForm.get('name')?.errors?.['pattern'] && ticketForm.get('name')?.touched">
+          Only alphabets allowed
+        </span>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <input type="email" formControlName="email" placeholder="Email"
+          [class.invalid]="ticketForm.get('email')?.invalid && ticketForm.get('email')?.touched">
+        <span class="error-msg" *ngIf="ticketForm.get('email')?.errors?.['required'] && ticketForm.get('email')?.touched">
+          Email is required
+        </span>
+        <span class="error-msg" *ngIf="ticketForm.get('email')?.errors?.['email'] && ticketForm.get('email')?.touched">
+          Enter a valid email
+        </span>
+      </div>
+
+      <!-- Description -->
+      <div class="form-group">
+        <textarea formControlName="description" placeholder="Description"
+          [class.invalid]="ticketForm.get('description')?.invalid && ticketForm.get('description')?.touched"></textarea>
+        <span class="error-msg" *ngIf="ticketForm.get('description')?.errors?.['required'] && ticketForm.get('description')?.touched">
+          Description is required
+        </span>
+        <span class="error-msg" *ngIf="ticketForm.get('description')?.errors?.['maxlength'] && ticketForm.get('description')?.touched">
+          Max 200 words allowed
+        </span>
+      </div>
+<button type="submit" class="submit-btn">Submit Ticket</button>
+
+    </form>
+  </div>
+</div>
+
+<!-- Toast popup -->
+<!-- Add this once in your app or component -->
+<div id="toast-container"></div>

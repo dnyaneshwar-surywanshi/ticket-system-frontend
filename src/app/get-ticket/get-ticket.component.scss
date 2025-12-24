@@ -1,0 +1,83 @@
+ 
+.ticket-wrapper {
+  max-width: 900px;
+  margin: 50px auto;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+/* Ticket Card */
+.ticket-card {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ticket-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+/* Ticket Header */
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #bc1888;
+  margin: 0;
+}
+
+/* Dashboard style button */
+.dashboard-btn {
+  padding: 10px 25px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: 2px #bc1888 solid;
+  background-color: #bc1888;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.dashboard-btn:hover {
+  background-color: rgba(188, 24, 136, 0.5);
+  color: #bc1888;
+  border-color: rgba(188, 24, 136, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px #bc1888;
+}
+
+/* Ticket Details */
+.ticket-details {
+  margin-top: 15px;
+  padding: 15px;
+  border-left: 4px solid #bc1888;
+  background-color: #f8f4f9;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Loading & Error */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #bc1888;
+  font-weight: 600;
+}
+
+.error-msg {
+  text-align: center;
+  color: #dc3545;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
